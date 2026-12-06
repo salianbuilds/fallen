@@ -1,0 +1,9 @@
+# PlatformIO build output and per-machine state
+.pio/
+.pioenvs/
+.piolibdeps/
+.vscode/
+.DS_Store
+
+# Local build / install captures
+*.log
